@@ -4,7 +4,7 @@
 **`setPlaceholderSymbol(left, right)`**
 
 sets left and right symbol used for placeholders in template
-default: '[[something]]'
+default: <nowiki>[[something]]</nowiki>
 if you need for exapmle ${something}, use:
 setPlaceholderSymbol('${', '}')
 
