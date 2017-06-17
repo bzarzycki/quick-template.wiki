@@ -29,5 +29,5 @@ return random float from given range
 return random string for given mask, puts digit instead of '_',
 for exapmle if mask is '____-____' it may return '2132-9239'
 
-**randomStr(buffer, size)**
+**`randomStr(buffer, size)`**
 return random substring with given size, for buffer
